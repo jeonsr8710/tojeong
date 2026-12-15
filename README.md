@@ -7,14 +7,30 @@
 - 인터넷이 없어도 계산과 화면은 그대로 동작합니다(글꼴만 기본 글꼴로 바뀝니다).
 - 휴대폰, 태블릿, 데스크탑 화면 크기에 맞춰 자동으로 배치가 바뀝니다.
 
-## GitHub Pages 로 올리기
+## 배포 상태 (GitHub Pages)
+
+- 주소: https://jeonsr8710.github.io/tojeong/
+- 저장소: https://github.com/jeonsr8710/tojeong (Public)
+- Pages 소스: `gh-pages` 브랜치 / `/ (root)` — Deploy from a branch
+- 첫 배포: 2026-12-15
+
+### 수정할 때
+
+`main` 과 `gh-pages` 두 브랜치에 같은 내용이 들어 있고, 실제로 서비스되는 쪽은 `gh-pages` 입니다.
+파일을 고치면 두 브랜치에 모두 올려야 화면에 반영됩니다. `gh-pages` 에 올린 뒤 1~2분이면 자동으로 다시 빌드됩니다.
+
+```
+git push origin main
+git push origin main:gh-pages
+```
+
+## 처음부터 새로 올릴 때
 
 1. GitHub 에서 새 저장소(Repository)를 만듭니다. 이름은 예: `tojeong`
 2. Public 으로 설정합니다. (Pages 는 무료 계정에서 Public 저장소만 됩니다)
-3. 이 폴더의 `index.html` 과 `README.md` 를 저장소에 올립니다.
-4. 저장소 → Settings → Pages 로 갑니다.
-5. Source 를 `Deploy from a branch`, Branch 를 `main`, 폴더를 `/ (root)` 로 지정하고 Save.
-6. 1~2분 뒤 아래 주소로 열립니다.
+3. `index.html` 과 `README.md` 를 `gh-pages` 브랜치에 올립니다. (이 저장소처럼 `gh-pages` 브랜치를 밀면 Pages 가 자동으로 켜집니다)
+4. 저장소 → Settings → Pages 에서 Source 가 `Deploy from a branch`, Branch 가 `gh-pages`, 폴더가 `/ (root)` 인지 확인합니다.
+5. 1~2분 뒤 아래 주소로 열립니다.
 
 ```
 https://<깃허브아이디>.github.io/tojeong/
